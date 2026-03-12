@@ -58,17 +58,7 @@ node upload.js
 
 
 
-Environment Variables
 
-To run the upload script, set the following environment variable:
-
-DOCUMENT360_API_KEY
-
-This value should contain the API token provided for accessing the Document360 API.
-
-Example:
-
-DOCUMENT360_API_KEY=your_api_key_here
 
 
 
